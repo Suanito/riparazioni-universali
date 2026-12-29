@@ -23,3 +23,7 @@ Si può avviare a mano da **Actions → Deploy sito → Run workflow**.
 - Il sito online è solo ciò che sta in `sito/`: niente documenti interni.
 - Le immagini del marchio in `sito/assets/` sono copie dei file originali.
 - Dopo ogni pubblicazione, controllare l'esito del workflow e la pagina online.
+
+## Problemi comuni
+
+- **Push rifiutato con errore HTTP 400** (con Git 2.39 e file grandi): impostare una volta nella cartella del progetto `git config http.postBuffer 20971520`, poi riprovare.
