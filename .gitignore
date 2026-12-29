@@ -1,0 +1,11 @@
+# Repository pubblico: entra solo ciò che serve al sito.
+# Tutto il resto (documenti interni, materiali di lavoro, identità) resta in locale.
+/*
+!/.gitignore
+!/README.md
+!/WORKFLOW.md
+!/.github/
+!/sito/
+
+# File di sistema
+.DS_Store

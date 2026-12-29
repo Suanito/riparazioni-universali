@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Riparazioni Universali — Sito in preparazione</title>
+  <meta name="description" content="Riparazioni Universali: sito in preparazione.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#590816">
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icona-192.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <style>
+    :root{
+      --bordeaux:#590816;
+      --bianco:#FFFFFF;
+      --grigio-scuro:#232323;
+      --grigio-medio:#5C5C5C;
+      --grigio-chiaro:#F2F2F2;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      display:grid;
+      place-items:center;
+      min-height:100svh;
+      padding:24px;
+      background:var(--grigio-chiaro);
+      color:var(--grigio-scuro);
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+      -webkit-font-smoothing:antialiased;
+    }
+    main{
+      width:100%;
+      max-width:420px;
+      padding:44px 28px 40px;
+      background:var(--bianco);
+      border:1px solid rgba(35,35,35,.08);
+      border-radius:14px;
+      text-align:center;
+      box-shadow:0 10px 30px rgba(35,35,35,.06);
+    }
+    .simbolo{
+      display:block;
+      width:104px;
+      height:auto;
+      margin:0 auto 22px;
+      background:var(--bianco);
+    }
+    .wordmark{
+      display:block;
+      width:100%;
+      max-width:300px;
+      height:auto;
+      margin:0 auto;
+    }
+    .riga{
+      width:44px;
+      height:3px;
+      margin:26px auto 20px;
+      background:var(--bordeaux);
+      border-radius:2px;
+    }
+    p{
+      margin:0;
+      font-size:1.05rem;
+      line-height:1.5;
+      color:var(--grigio-medio);
+    }
+    @media (max-width:380px){
+      main{padding:36px 20px 32px}
+      .simbolo{width:88px}
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <picture>
+      <source srcset="assets/logo-simbolo.webp" type="image/webp">
+      <img class="simbolo" src="assets/logo-simbolo.png" alt="Simbolo di Riparazioni Universali" width="800" height="762">
+    </picture>
+    <img class="wordmark" src="assets/wordmark.png" alt="Riparazioni Universali" width="1000" height="289">
+    <div class="riga" aria-hidden="true"></div>
+    <p>Sito in preparazione.</p>
+  </main>
+</body>
+</html>
